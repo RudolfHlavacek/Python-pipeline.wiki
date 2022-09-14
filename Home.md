@@ -6,4 +6,16 @@ To display coverage in Terminal just type `coverage report -m`, parameter `-m` w
 Command `coverage html` will generate htmlcov\index.html, which contains coverage report.
 
 
+## More sources
+* Article on [How to use code coverage in Python with pytest?](https://breadcrumbscollector.tech/how-to-use-code-coverage-in-python-with-pytest/)
+* Video [100 Percent Test Coverage in Python](https://www.youtube.com/watch?v=7BJ_BKeeJyM) - 12 min
+* Article [Testing Python Applications with Pytest](https://semaphoreci.com/community/tutorials/testing-python-applications-with-pytest)
+* Article [20 Types of Tests Every Developer Should Know](https://semaphoreci.com/blog/20-types-of-testing-developers-should-know)
+* About `pytest` [at tutorialspoint.com](https://www.tutorialspoint.com/pytest/pytest_quick_guide.htm)
+* Article [Python Code Coverage Using GitHub Actions and Codecov](https://about.codecov.io/blog/python-code-coverage-using-github-actions-and-codecov/)
+* [Don't know](https://www.mabl.com/articles/how-to-improve-test-coverage-in-software-development)
+* Repository [Testing and Code coverage with Python](https://github.com/IBM/IBMDeveloper-recipes/blob/main/testing-and-code-coverage-with-python/index.md)
+* [How Much Test Coverage Is Enough For Your Testing Strategy?](https://www.seguetech.com/how-much-test-coverage-enough-testing-strategy/)
+
+
 It's good to create file __init__.py in test folder.
