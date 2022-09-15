@@ -35,4 +35,4 @@ It's good to create file __init__.py in test folder.
 ---
 - Toto by mohlo resit muj problem s urcenim poctu zavolani funkce: [Spy in pytest-mock](https://pytest-mock.readthedocs.io/en/latest/usage.html#spy)
     - Nevim
-- [How to count function calls using decorators?](https://stackoverflow.com/questions/44968004/how-to-count-function-calls-using-decorators)
+- stack overflow [How to count function calls using decorators?](https://stackoverflow.com/questions/44968004/how-to-count-function-calls-using-decorators)
