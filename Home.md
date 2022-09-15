@@ -23,3 +23,13 @@ then run command `coverage report -m` or `coverage html` for export.
 
 
 It's good to create file __init__.py in test folder.
+
+
+
+---
+## How to count number of function calls and also Fibonacci example
+
+- Article about Memoization [Memoization and Decorators](https://python-course.eu/advanced-python/memoization-decorators.php)
+- Article from blog [How to Write Independent Unit Test with Pytest and Mock Techniques](https://blogs.sap.com/2022/02/16/how-to-write-independent-unit-test-with-pytest-and-mock-techniques/)
+- Documentation for py lib [pytest-mock](https://pytest-mock.readthedocs.io/en/latest/configuration.html#use-standalone-mock-package)
+- 
