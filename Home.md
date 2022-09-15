@@ -5,8 +5,12 @@ In PyCharm Terminal write `coverage run -m pytest -v` to create .coverage file f
 To display coverage in Terminal just type `coverage report -m`, parameter `-m` will show line numbers of statements in each module that weren't executed.
 Command `coverage html` will generate htmlcov\index.html, which contains coverage report.
 
+To run coverage test with branch coverage use `--branch` -> `coverage run --branch -m pytest -v`,
+then run command `coverage report -m` or `coverage html` for export.
+
 
 ## More sources
+---
 * Article on [How to use code coverage in Python with pytest?](https://breadcrumbscollector.tech/how-to-use-code-coverage-in-python-with-pytest/)
 * Video [100 Percent Test Coverage in Python](https://www.youtube.com/watch?v=7BJ_BKeeJyM) - 12 min
 * Article [Testing Python Applications with Pytest](https://semaphoreci.com/community/tutorials/testing-python-applications-with-pytest)
