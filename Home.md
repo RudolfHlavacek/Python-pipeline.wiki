@@ -12,6 +12,8 @@ then run command `coverage report -m` or `coverage html` for export.
 ## More sources
 ---
 * Article on [How to use code coverage in Python with pytest?](https://breadcrumbscollector.tech/how-to-use-code-coverage-in-python-with-pytest/)
+* YT video [**Automated Testing in Python with pytest, tox, and GitHub Actions**](https://www.youtube.com/watch?v=DhUpxWjOhME) - 27 min.
+    * Looks good CI CD pipeline implementation with assets like badges, testing on different OS, etc.
 * Video [100 Percent Test Coverage in Python](https://www.youtube.com/watch?v=7BJ_BKeeJyM) - 12 min
 * Article [Testing Python Applications with Pytest](https://semaphoreci.com/community/tutorials/testing-python-applications-with-pytest)
 * Article [20 Types of Tests Every Developer Should Know](https://semaphoreci.com/blog/20-types-of-testing-developers-should-know)
