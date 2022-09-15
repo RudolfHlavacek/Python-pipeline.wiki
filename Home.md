@@ -32,4 +32,6 @@ It's good to create file __init__.py in test folder.
 - Article about Memoization [Memoization and Decorators](https://python-course.eu/advanced-python/memoization-decorators.php)
 - Article from blog [How to Write Independent Unit Test with Pytest and Mock Techniques](https://blogs.sap.com/2022/02/16/how-to-write-independent-unit-test-with-pytest-and-mock-techniques/)
 - Documentation for py lib [pytest-mock](https://pytest-mock.readthedocs.io/en/latest/configuration.html#use-standalone-mock-package)
+---
+- Toto by mohlo resit muj problem s urcenim poctu zavolani funkce: [Spy in pytest-mock](https://pytest-mock.readthedocs.io/en/latest/usage.html#spy)
 - 
