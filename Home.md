@@ -38,3 +38,12 @@ It's good to create file __init__.py in test folder.
 - Toto by mohlo resit muj problem s urcenim poctu zavolani funkce: [Spy in pytest-mock](https://pytest-mock.readthedocs.io/en/latest/usage.html#spy)
     - Nevim
 - stack overflow [How to count function calls using decorators?](https://stackoverflow.com/questions/44968004/how-to-count-function-calls-using-decorators)
+
+---
+## YT kanál RealPython
+Video [What's the meaning of underscores (_ & __) in Python variable names?](https://www.youtube.com/watch?v=ALZmCy2u0jQ)
+Mají další videa na témata jako:
+- *args nad **kwargs
+- [Python Context Managers and the "with" Statement (__enter__ & __exit__)](https://www.youtube.com/watch?v=iba-I4CrmyA)
+- [Method Types in Python OOP: @classmethod, @staticmethod, and Instance Methods](https://www.youtube.com/watch?v=PNpt7cFjGsM)
+- 
