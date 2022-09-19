@@ -51,5 +51,16 @@ Mají další videa na témata jako:
 ---
 ## Logging
 - Dobré video na YT [Logging in Python - Advanced Python 10 - Programming Tutorial](https://www.youtube.com/watch?v=p0A4CV4MWd0)
-- Pěkně vysvětlené v půl hodinovém YT videu [A guided tour of Python logging](https://www.youtube.com/watch?v=DxZ5WEo4hvU)
-    - Vuy
+- Pěkně vysvětlené v půl hodinovém YT videu [A guided tour of Python logging](https://www.youtube.com/watch?v=DxZ5WEo4hvU). Vysvětleny pojmy jako:
+    - Logger, LogRecord, Handler, Formatter - (4 základní "hráči", když jde o logování)
+    - Vypadá to docela odborné, na úrovni a srozumitelné
+
+---
+
+---
+
+---
+## Další zdroje
+- Video [25 nooby Python habits you need to ditch](https://www.youtube.com/watch?v=qUeud6DvOWI)
+- Video  na YT kanalu Socratica [A Random Walk & Monte Carlo Simulation || Python Tutorial || Learn Python Programming](https://www.youtube.com/watch?v=BfS2H1y6tzQ)
+    - [ ] Projit zda mají parteon a popremýšlet o sponzoringu - Socratica, Cherno nebo Zákony bohatství - Udělat ticket
