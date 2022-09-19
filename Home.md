@@ -42,8 +42,9 @@ It's good to create file __init__.py in test folder.
 ---
 ## YT kanál RealPython
 Video [What's the meaning of underscores (_ & __) in Python variable names?](https://www.youtube.com/watch?v=ALZmCy2u0jQ)
+
 Mají další videa na témata jako:
-- *args nad **kwargs
+- [Optional Arguments in Python With *args and **kwargs](https://www.youtube.com/watch?v=WcTXxX3vYgY)
 - [Python Context Managers and the "with" Statement (__enter__ & __exit__)](https://www.youtube.com/watch?v=iba-I4CrmyA)
 - [Method Types in Python OOP: @classmethod, @staticmethod, and Instance Methods](https://www.youtube.com/watch?v=PNpt7cFjGsM)
 - 
