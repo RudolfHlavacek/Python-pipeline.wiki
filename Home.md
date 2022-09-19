@@ -47,4 +47,9 @@ Mají další videa na témata jako:
 - [Optional Arguments in Python With *args and **kwargs](https://www.youtube.com/watch?v=WcTXxX3vYgY)
 - [Python Context Managers and the "with" Statement (__enter__ & __exit__)](https://www.youtube.com/watch?v=iba-I4CrmyA)
 - [Method Types in Python OOP: @classmethod, @staticmethod, and Instance Methods](https://www.youtube.com/watch?v=PNpt7cFjGsM)
-- 
+
+---
+## Logging
+- Dobré video na YT [Logging in Python - Advanced Python 10 - Programming Tutorial](https://www.youtube.com/watch?v=p0A4CV4MWd0)
+- Pěkně vysvětlené v půl hodinovém YT videu [A guided tour of Python logging](https://www.youtube.com/watch?v=DxZ5WEo4hvU)
+    - Vuy
