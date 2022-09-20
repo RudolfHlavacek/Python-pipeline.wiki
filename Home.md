@@ -55,6 +55,9 @@ Mají další videa na témata jako:
     - Logger, LogRecord, Handler, Formatter - (4 základní "hráči", když jde o logování)
     - Vypadá to docela odborné, na úrovni a srozumitelné
 
+### colorlog
+- Projit [colorlog on pypi.org](https://pypi.org/project/colorlog/)
+
 ---
 
 ---
@@ -64,3 +67,15 @@ Mají další videa na témata jako:
 - Video [25 nooby Python habits you need to ditch](https://www.youtube.com/watch?v=qUeud6DvOWI)
 - Video  na YT kanalu Socratica [A Random Walk & Monte Carlo Simulation || Python Tutorial || Learn Python Programming](https://www.youtube.com/watch?v=BfS2H1y6tzQ)
     - [ ] Projit zda mají parteon a popremýšlet o sponzoringu - Socratica, Cherno nebo Zákony bohatství - Udělat ticket
+
+---
+---
+## Dokumetace
+
+### sphinx
+
+- [Creating Documentation on packaging.python.org](https://packaging.python.org/en/latest/tutorials/creating-documentation/)
+- [Importing Your Documentation on docs.readthedocs.io](https://docs.readthedocs.io/en/latest/intro/import-guide.html)
+- Another article on [The Hitchhiker's Guide to Python](https://docs.python-guide.org/writing/documentation/)
+- [YT search](https://www.youtube.com/results?search_query=how+to+use+sphinx+for+python+documentation)
+- [Guides on packaging.python.org](https://packaging.python.org/en/latest/guides/)
