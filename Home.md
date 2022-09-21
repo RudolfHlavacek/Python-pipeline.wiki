@@ -79,3 +79,24 @@ Mají další videa na témata jako:
 - Another article on [The Hitchhiker's Guide to Python](https://docs.python-guide.org/writing/documentation/)
 - [YT search](https://www.youtube.com/results?search_query=how+to+use+sphinx+for+python+documentation)
 - [Guides on packaging.python.org](https://packaging.python.org/en/latest/guides/)
+
+
+---
+---
+---
+# Tip for python project get_recheable_ip_adresses.py
+
+## Ziel: Script shall write recheable IP addresses into the file. 
+
+## Details
+
+Script will ask user to set starting address and stop address. It evaluates validity of input addresses.
+Counts number of addresses which will be ping through cmd. Estimates time and ask user if want to proceed.
+- If YES, then it start pinging addresses. Outputs shall be ALL log file, current log file, txt and csv files and console logging (script or pycharm studio.)
+
+
+It shall be PyCharm project with:
+- logging module
+- colorlog
+- pytest
+
