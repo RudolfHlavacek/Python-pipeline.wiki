@@ -86,3 +86,7 @@ Mají další videa na témata jako:
 ---
 # Tips for python projects...
 - "Always looking for a new ideas" - [Mastermind](https://www.youtube.com/watch?v=BOWdMBt8YVQ&t=19s&ab_channel=ReiMustang)
+
+
+[Simple unit converter in Python](https://stackoverflow.com/questions/32091117/simple-unit-converter-in-python)
+
