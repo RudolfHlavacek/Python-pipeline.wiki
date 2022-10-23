@@ -59,7 +59,7 @@ Mají další videa na témata jako:
 - Projit [colorlog on pypi.org](https://pypi.org/project/colorlog/)
 
 ---
-### Pandas
+## Pandas
 
 Příklady použití metody drop: [Pandas Drop Column(s) from DataFrame](https://sparkbyexamples.com/pandas/pandas-drop-columns-examples/)
 
