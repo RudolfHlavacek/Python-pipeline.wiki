@@ -3,6 +3,8 @@
 [![Python application](https://github.com/RudolfHlavacek/Python-pipeline/actions/workflows/python-app.yml/badge.svg?branch=main)](https://github.com/RudolfHlavacek/Python-pipeline/actions/workflows/python-app.yml)
 
 [![Pylint](https://github.com/RudolfHlavacek/Python-pipeline/actions/workflows/pylint.yml/badge.svg)](https://github.com/RudolfHlavacek/Python-pipeline/actions/workflows/pylint.yml)
+
+[![Python packagea](https://github.com/RudolfHlavacek/Python-pipeline/actions/workflows/python-package.yml/badge.svg)](https://github.com/RudolfHlavacek/Python-pipeline/actions/workflows/python-package.yml)
 ---
 In PyCharm Terminal write `coverage run -m pytest -v` to create .coverage file from which can be created report by using command `coverage html`. First command also runs pytest with `-v` which displays all executed tests.
 
