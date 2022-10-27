@@ -1,5 +1,7 @@
 # Welcome to the Python-pipeline wiki!
-
+---
+[![Python application](https://github.com/RudolfHlavacek/Python-pipeline/actions/workflows/python-app.yml/badge.svg?branch=main)](https://github.com/RudolfHlavacek/Python-pipeline/actions/workflows/python-app.yml)
+---
 In PyCharm Terminal write `coverage run -m pytest -v` to create .coverage file from which can be created report by using command `coverage html`. First command also runs pytest with `-v` which displays all executed tests.
 
 To display coverage in Terminal just type `coverage report -m`, parameter `-m` will show line numbers of statements in each module that weren't executed.
