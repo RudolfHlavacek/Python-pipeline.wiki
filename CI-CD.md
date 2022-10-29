@@ -36,7 +36,8 @@ concurency:
 ```
 ---
 
-# Pro uložení artefaktů (výsledky testů, logy, zbuilděný SW) [GitHub Actions - Upload Artifacts](https://www.youtube.com/watch?v=vlySg5UPIm4&list=PLiO7XHcmTsleGRnjT2o0ILzXUkzFJ87eR&index=4&ab_channel=MickeyGousset):
+# Pro uložení artefaktů (výsledky testů, logy, zbuilděný SW)
+Podle YT [GitHub Actions - Upload Artifacts](https://www.youtube.com/watch?v=vlySg5UPIm4&list=PLiO7XHcmTsleGRnjT2o0ILzXUkzFJ87eR&index=4&ab_channel=MickeyGousset)
 
 ```yml
 # 2 odsazeni (4 mezery)
