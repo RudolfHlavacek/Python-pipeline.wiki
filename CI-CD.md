@@ -107,6 +107,35 @@ Stačí pouze do commitu zadat jeden z následujících klíčových slov (včet
 ```yml
 run-name: ${{ github.actor }} is learning GitHub Actions
 ```
+---
+
+# Navazující joby
+Navazující joby používá se slovíčko `needs: NÁZEV-PŘEDCHOZÍHO-JOBU`, příklad: `needs: check-bats-version`
+
+V kódu:
+```yml
+name: learn-github-actions
+run-name: ${{ github.actor }} is learning GitHub Actions
+on: [push, workflow_dispatch]
+jobs:
+  check-bats-version:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v3
+      - uses: actions/setup-node@v3
+        with:
+          node-version: '14'
+      - run: npm install -g bats
+      - run: bats -v
+      - run: ping 127.0.0.1
+  
+  job-to-run-after-first:
+    runs-on: windows-latest
+    needs: check-bats-version
+    steps:
+      - run: echo "Hello"
+      - run: echo "Druhy Hello"
+```
 
 
 
