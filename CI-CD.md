@@ -1,4 +1,5 @@
-# Výpis obsahu objektu `github` podle YT videa [Twitch Stream - GitHub Actions - Concurrency](https://www.youtube.com/watch?v=XxufR0fjj8Y&list=PLiO7XHcmTsleGRnjT2o0ILzXUkzFJ87eR&index=4&t=2460s&ab_channel=MickeyGousset):
+# Výpis obsahu objektu `github`
+Podle YT videa [Twitch Stream - GitHub Actions - Concurrency](https://www.youtube.com/watch?v=XxufR0fjj8Y&list=PLiO7XHcmTsleGRnjT2o0ILzXUkzFJ87eR&index=4&t=2460s&ab_channel=MickeyGousset):
 
 ```yml
 name: Pylint
@@ -19,7 +20,7 @@ jobs:
 ```
 ---
 
-# Aby se buildoval pouze nejnovější commit na branchi a starší se zrušili []():
+# Build pouze nejnovějšího commit na branchi
 
 ```yml
 name: Concurrency PR
@@ -86,7 +87,18 @@ jobs:
           name: code-coverage-report-${{ github.head_ref}}
           path: coverage_html_report
 ```
+---
 
+# Skipping workflows on push
+YT [GitHub Actions - Skipping workflows on a push to the main branch](https://www.youtube.com/watch?v=etzh-QlvpJY&list=PLiO7XHcmTsleGRnjT2o0ILzXUkzFJ87eR&index=5&ab_channel=MickeyGousset)
+- Works ONLY with push and pull request events
+
+Stačí pouze do commitu zadat jeden z následujících klíčových slov (včetně hranaté závorky):
+- `[skip ci]`
+- `[ci skip]`
+- `[no ci]`
+- `[skip actions]`
+- `[actions skip]`
 
 
 
