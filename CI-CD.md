@@ -100,7 +100,13 @@ Stačí pouze do commitu zadat jeden z následujících klíčových slov (včet
 - `[no ci]`
 - `[skip actions]`
 - `[actions skip]`
+---
 
+# Přidání jména autora do názvu runu
+
+```yml
+run-name: ${{ github.actor }} is learning GitHub Actions
+```
 
 
 
