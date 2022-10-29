@@ -42,8 +42,10 @@ Pro uložení artefaktů (výsledky testů, logy, zbuilděný SW):
     - name: Archive code coverage results
       uses: actions/upload-artifact@v3
       with:
-          name: code-coverage-report-${{ github.head_ref}}
-          path: coverage_html_report
+          name: code-coverage-report-${{ github.head_ref}} # Takto se bude jmenovat artefakt na stazeni.
+          path: coverage_html_report # Obsah teto slozky se bude uchovavat
+          if-no-files-found: error
+          retention-days: 90 # Doba, po kterou bude artefakt uchovan (defaultne 90 dni)
 ```
 
 Celý kód:
