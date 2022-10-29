@@ -7,3 +7,12 @@ steps:
     GITHUB_CONTEXT: ${{ toJson(github) }}
   run: echo "$GITHUB_CONTEXT"
 ```
+---
+
+Aby se buildoval pouze nejnovější commit na branchi a starší se zrušili []():
+
+```yml
+concurency:
+  group: test-on-pr-${{ github.head_ref }}
+  cancel-in-progress: true
+```
