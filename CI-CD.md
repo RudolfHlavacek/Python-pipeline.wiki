@@ -33,3 +33,61 @@ concurency:
   # group: build-and-test
   cancel-in-progress: true
 ```
+---
+
+Pro uložení artefaktů (výsledky testů, logy, zbuilděný SW):
+
+```yml
+# 2 odsazeni (4 mezery)
+    - name: Archive code coverage results
+      uses: actions/upload-artifact@v3
+      with:
+          name: code-coverage-report-${{ github.head_ref}}
+          path: coverage_html_report
+```
+
+Celý kód:
+```yml
+name: Pylint
+
+on: [push,workflow_dispatch]
+
+jobs:
+  build:
+    runs-on: windows-latest
+    strategy:
+      matrix:
+        python-version: ["3.8", "3.9", "3.10"]
+    steps:
+    - uses: actions/checkout@v3
+    - uses: actions/download-artifact@v3
+    - name: Set up Python ${{ matrix.python-version }}
+      uses: actions/setup-python@v3
+      with:
+        python-version: ${{ matrix.python-version }}
+    - name: Install dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install pylint
+    - name: Analysing the code with pylint
+      run: |
+        pylint --exit-zero $(git ls-files '*.py')
+    - name: Running python coverage
+      run: |
+        pip install pytest coverage loguru
+        coverage run --branch -m pytest -v
+        coverage report -m
+        coverage html
+    - name: Archive code coverage results
+      uses: actions/upload-artifact@v3
+      with:
+          name: code-coverage-report-${{ github.head_ref}}
+          path: coverage_html_report
+```
+
+
+
+
+
+
+
