@@ -26,9 +26,9 @@ flake8 . --count --select=E9,F63,F7,F82 --show-source --statistics
 flake8 . --count --exit-zero --max-complexity=10 --max-line-length=127 --statistics
 ```
 - `--count` - Na konci výpisu uvede počet errorů, warningů a failů
-- `--select=E9` - Všechny _Runtime_ errory. Tj.:
-    - **E901** - SyntaxError or IndentationError
-    - `E902` - IOError. Lze zadat i jako `--select=E`.
+- `--select=E9` - Všechny _Runtime_ errory.
+    - **`E901`** - SyntaxError or IndentationError
+    - **`E902`** - IOError. Lze zadat i jako `--select=E`.
 - `--show-source` - Vypíše i kus kódu, kde k chybě došlo
 - `--statistics` - Vypíše statistiky, tj. typy a počty chyb
 - `--exit-zero` - Umožní bezchybné ukončení analýzy s exit kódem 0, tj. bez chyby.
