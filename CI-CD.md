@@ -186,6 +186,8 @@ Nějaké lze najít [GitHub Badge](https://badgen.net/github)
 
 Například:
 
+![Badge twitter](https://badgen.net/badge/hello/world/red?icon=twitter)
+
 ![Badge watchers](https://badgen.net/github/watchers/RudolfHlavacek/Python-pipeline)
 
 ![Badge issues](https://badgen.net/github/issues/RudolfHlavacek/Python-pipeline)
