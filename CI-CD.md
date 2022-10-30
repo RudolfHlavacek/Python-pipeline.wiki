@@ -98,7 +98,7 @@ jobs:
 
 # Skipping workflows on push
 YT [GitHub Actions - Skipping workflows on a push to the main branch](https://www.youtube.com/watch?v=etzh-QlvpJY&list=PLiO7XHcmTsleGRnjT2o0ILzXUkzFJ87eR&index=5&ab_channel=MickeyGousset)
-- Works ONLY with push and pull request events
+- Works ONLY with `push` and `pull request events`
 
 Stačí pouze do commitu zadat jeden z následujících klíčových slov (včetně hranaté závorky):
 - `[skip ci]`
