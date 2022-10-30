@@ -10,6 +10,9 @@ dev-ci
 [![Get GITHUB CONTEXT dev-vi](https://github.com/RudolfHlavacek/Python-pipeline/actions/workflows/get-github-context.yml/badge.svg?branch=dev-ci)](https://github.com/RudolfHlavacek/Python-pipeline/actions/workflows/get-github-context.yml)
 
 
+[![Get GITHUB CONTEXT](https://github.com/RudolfHlavacek/Python-pipeline/actions/workflows/get-github-context.yml/badge.svg?branch=dev-ci)](https://github.com/RudolfHlavacek/Python-pipeline/actions/workflows/get-github-context.yml)
+
+
 ![alt tex](obr URL)
 
 [text](URL)
