@@ -1,7 +1,7 @@
 # Rady na úvod
-1. Než začnu, tak si vytvořím default YML soubory, třeba ze šablon v branchi main.
-1. V main soubor upravím aby obsahoval on: [workflow_dispatch]. Tím zajistím, že budu moct spouštět pipelinu ručně.
-3. Poté mohu vytvořit novou branch dev-ci, na které poté upravuji vytvořené soubory
+1. Než začnu, tak si vytvořím default `YML` soubory v branchi `main`. Umístení musí být v `.github/workflows/`!
+2. V `main` soubor upravím aby obsahoval `on: [workflow_dispatch]`. Tím zajistím, že budu moct spouštět pipelinu ručně.
+3. Poté mohu vytvořit z `main` novou branch `dev-ci`, na které poté upravuji vytvořené soubory
 
 
 # Výpis obsahu objektu `github`
