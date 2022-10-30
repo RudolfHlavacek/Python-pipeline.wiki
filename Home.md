@@ -2,7 +2,7 @@
 ---
 main
 
-[![Get GITHUB CONTEXT](https://github.com/RudolfHlavacek/Python-pipeline/actions/workflows/get-github-context.yml/badge.svg?branch=main)](https://github.com/RudolfHlavacek/Python-pipeline/actions/workflows/get-github-context.yml)
+[![Get GITHUB CONTEXT](https://github.com/RudolfHlavacek/Python-pipeline/actions/workflows/get-github-context.yml/badge.svg?branch=main)](https://github.com/RudolfHlavacek/Python-pipeline/actions/workflows/get-github-context.yml/badge.svg?branch=main)
 
 
 dev-ci
