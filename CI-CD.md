@@ -1,3 +1,9 @@
+# Rady na úvod
+1. Než začnu, tak si vytvořím default YML soubory, třeba ze šablon v branchi main.
+1. V main soubor upravím aby obsahoval on: [workflow_dispatch]. Tím zajistím, že budu moct spouštět pipelinu ručně.
+3. Poté mohu vytvořit novou branch dev-ci, na které poté upravuji vytvořené soubory
+
+
 # Výpis obsahu objektu `github`
 Podle YT videa [Twitch Stream - GitHub Actions - Concurrency](https://www.youtube.com/watch?v=XxufR0fjj8Y&list=PLiO7XHcmTsleGRnjT2o0ILzXUkzFJ87eR&index=4&t=2460s&ab_channel=MickeyGousset):
 
