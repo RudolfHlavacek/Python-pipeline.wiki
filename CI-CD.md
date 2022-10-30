@@ -183,8 +183,21 @@ jobs:
 
 Pro zlepšení přehlednosti lze použít badge.
 Nějaké lze najít [GitHub Badge](https://badgen.net/github)
+
 Například:
-[badge](https://badgen.net/github/watchers/RudolfHlavacek/Python-pipeline)
+
 ![Badge watchers](https://badgen.net/github/watchers/RudolfHlavacek/Python-pipeline)
+
+![Badge issues](https://badgen.net/github/issues/RudolfHlavacek/Python-pipeline)
+
+![Badge open issues](https://badgen.net/github/open-issues/RudolfHlavacek/Python-pipeline)
+
+![Badge commits](https://badgen.net/github/commits/RudolfHlavacek/Python-pipeline)
+
+![Badge last commit](https://badgen.net/github/last-commit/RudolfHlavacek/Python-pipeline)
+
+![Badge downloads](https://badgen.net/github/assets-dl/RudolfHlavacek/Python-pipeline)
+
+
 
 
