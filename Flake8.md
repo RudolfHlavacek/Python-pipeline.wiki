@@ -1,7 +1,7 @@
 [flake8](https://flake8.pycqa.org/en/latest/) je wrapper nad pycodestyle
 
 ## Error codes
-Kódy se dají najít [ZDE](https://pycodestyle.pycqa.org/en/latest/intro.html#error-codes)
+Error kódy se dají najít [ZDE](https://pycodestyle.pycqa.org/en/latest/intro.html#error-codes)
 
 ## Instalace:
 ```
@@ -25,15 +25,13 @@ flake8 . --count --select=E9,F63,F7,F82 --show-source --statistics
 # exit-zero treats all errors as warnings. The GitHub editor is 127 chars wide
 flake8 . --count --exit-zero --max-complexity=10 --max-line-length=127 --statistics
 ```
-- --count - 
-- --select=E9 - 
-    - E9
-    - W
-- --show-source
-- --statistics
-- --exit-zero
-- --max-complexity=10
-- --max-line-length=127
+- `--count` - Na konci výpisu uvede počet errorů, warningů a failů
+- `--select=E9` - Všechny _Runtime_ errory. tj. **E901** - SyntaxError or IndentationError a `E902` - IOError. Lze zadat i jako `--select=E`.
+- `--show-source` - Vypíše i kus kódu, kde k chybě došlo
+- `--statistics` - Vypíše statistiky, tj. typy a počty chyb
+- `--exit-zero` - Umožní bezchybné ukončení analýzy s exit kódem 0, tj. bez chyby.
+- `--max-complexity=10` - Kontroluje i maximální počet vnoření
+- `--max-line-length=127` - Kontroluje i maximální délku řádku
 
 
 
