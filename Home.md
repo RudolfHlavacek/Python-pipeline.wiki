@@ -7,7 +7,7 @@ main
 
 dev-ci
 
-[![Get GITHUB CONTEXT](https://github.com/RudolfHlavacek/Python-pipeline/actions/workflows/get-github-context.yml/badge.svg?branch=dev-ci)](https://github.com/RudolfHlavacek/Python-pipeline/actions/workflows/get-github-context.yml)
+[![Get GITHUB CONTEXT dev-vi](https://github.com/RudolfHlavacek/Python-pipeline/actions/workflows/get-github-context.yml/badge.svg?branch=dev-ci)](https://github.com/RudolfHlavacek/Python-pipeline/actions/workflows/get-github-context.yml)
 
 ---
 
