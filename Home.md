@@ -1,5 +1,18 @@
 # Welcome to the Python-pipeline wiki!
 ---
+main
+
+[![Get GITHUB CONTEXT](https://github.com/RudolfHlavacek/Python-pipeline/actions/workflows/get-github-context.yml/badge.svg?branch=main)](https://github.com/RudolfHlavacek/Python-pipeline/actions/workflows/get-github-context.yml)
+
+
+dev-ci
+
+[![Get GITHUB CONTEXT](https://github.com/RudolfHlavacek/Python-pipeline/actions/workflows/get-github-context.yml/badge.svg?branch=dev-ci)](https://github.com/RudolfHlavacek/Python-pipeline/actions/workflows/get-github-context.yml)
+
+---
+
+
+
 [![Python application](https://github.com/RudolfHlavacek/Python-pipeline/actions/workflows/python-app.yml/badge.svg?branch=main)](https://github.com/RudolfHlavacek/Python-pipeline/actions/workflows/python-app.yml)
 
 [![Pylint](https://github.com/RudolfHlavacek/Python-pipeline/actions/workflows/pylint.yml/badge.svg)](https://github.com/RudolfHlavacek/Python-pipeline/actions/workflows/pylint.yml)
