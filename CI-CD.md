@@ -35,7 +35,7 @@ on:
   pull_request:
     branches: [ main ]
 
-concurency:
+concurrency:
   group: test-on-pr-${{ github.head_ref }}
   # group: build-and-test
   cancel-in-progress: true
