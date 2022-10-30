@@ -177,8 +177,14 @@ jobs:
       - run: echo "Hello"
       - run: echo "Druhy Hello"
 ```
+---
 
+# Badge
 
-
+Pro zlepšení přehlednosti lze použít badge.
+Nějaké lze najít [GitHub Badge](https://badgen.net/github)
+Například:
+[badge](https://badgen.net/github/watchers/RudolfHlavacek/Python-pipeline)
+![Badge watchers](https://badgen.net/github/watchers/RudolfHlavacek/Python-pipeline)
 
 
