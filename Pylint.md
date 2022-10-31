@@ -11,3 +11,14 @@
                         When enabled, pylint would attempt to guess common
                         misconfiguration and emit user-friendly hints instead
                         of false-positive error messages. [current: yes]
+
+
+ -r <y_or_n>, --reports=<y_or_n>
+                        Tells whether to display a full report or only the
+                        messages. [current: no]
+
+   -E, --errors-only   In error mode, checkers without error messages are
+                        disabled and for others, only the ERROR messages are
+                        displayed, and no reports are done by default.
+
+
