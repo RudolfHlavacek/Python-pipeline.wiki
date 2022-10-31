@@ -22,3 +22,5 @@
                         displayed, and no reports are done by default.
 
 
+[All shells](https://dev.to/pwd9000/github-actions-all-the-shells-581h)
+
