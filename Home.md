@@ -89,6 +89,10 @@ Mají další videa na témata jako:
 ### colorlog
 - Projit [colorlog on pypi.org](https://pypi.org/project/colorlog/)
 
+[Two Logging Options Better than Print Statements](https://www.peterbaumgartner.com/blog/logging-beyond-print/)
+- Loguru
+- Tqdm
+
 ---
 ## Pandas
 
