@@ -128,5 +128,6 @@ Příklady použití metody drop: [Pandas Drop Column(s) from DataFrame](https:/
 - "Always looking for a new ideas" - [Mastermind](https://www.youtube.com/watch?v=BOWdMBt8YVQ&t=19s&ab_channel=ReiMustang)
 
 
-[Simple unit converter in Python](https://stackoverflow.com/questions/32091117/simple-unit-converter-in-python) - stackoverflow
-PDF to MP3 convertor ve videu [Automating My Life with Python: The Ultimate Guide | Code With Me](https://www.youtube.com/watch?v=LXsdt6RMNfY&ab_channel=TiffInTech)
+- [Simple unit converter in Python](https://stackoverflow.com/questions/32091117/simple-unit-converter-in-python) - stackoverflow
+- PDF to MP3 convertor ve videu [Automating My Life with Python: The Ultimate Guide | Code With Me](https://www.youtube.com/watch?v=LXsdt6RMNfY&ab_channel=TiffInTech)
+
