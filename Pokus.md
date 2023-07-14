@@ -1,6 +1,10 @@
-Pokus s ukládáním drawio
+Pokus s ukládáním drawio (vloženo přetažením)
 
+Originální souboty (save as)
+PNG:
 ![0](https://github.com/RudolfHlavacek/Python-pipeline/assets/70911572/aa8895df-4102-45c4-bc1e-39d55dd0cd24)
+
+SVG:
 ![0](https://github.com/RudolfHlavacek/Python-pipeline/assets/70911572/afc43bfa-37c0-4365-8b36-18abf9608714)
 [0-export-url.txt](https://github.com/RudolfHlavacek/Python-pipeline/files/12058956/0-export-url.txt)
 
