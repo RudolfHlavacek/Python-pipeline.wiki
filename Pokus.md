@@ -26,9 +26,20 @@ PNG:
 ![0-Page-1 drawio](https://github.com/RudolfHlavacek/Python-pipeline/assets/70911572/a4d6c4ca-a68d-4475-85e1-71238379fe4b)
 
 PNG:
+
 ![0-Stránka-2 drawio (1)](https://github.com/RudolfHlavacek/Python-pipeline/assets/70911572/f916a409-ecae-4148-acb1-f3cc77fdfbcc)
 
+PNG:
 
 ![0-Stránka-2 drawio](https://github.com/RudolfHlavacek/Python-pipeline/assets/70911572/ceb097bf-fd22-4968-9f4b-41ab2032de1d)
+
+---
+
+SVG:
+
 ![0-Stránka-2 drawio](https://github.com/RudolfHlavacek/Python-pipeline/assets/70911572/41c7b179-08ec-47f3-a8ea-a80e5e038589)
+
+---
+
+JPG:
 ![0-Stránka-2](https://github.com/RudolfHlavacek/Python-pipeline/assets/70911572/c6a693ff-d021-4fca-842f-8b21ce4e4b45)
